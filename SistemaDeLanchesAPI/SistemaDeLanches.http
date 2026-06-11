@@ -1,0 +1,6 @@
+@SistemaDeLanchesAPI_HostAddress = http://localhost:5246
+
+GET {{SistemaDeLanches_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
